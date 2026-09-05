@@ -30,10 +30,10 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'simplecov_json_formatter', '~> 0.1.2'
   spec.add_development_dependency 'pry', '~> 0.14.2'
 
-  spec.add_runtime_dependency 'redis', '~> 5.0', '>= 5.0.6'
+  spec.add_runtime_dependency 'redis', '< 7.0', '>= 5.0.6'
   spec.add_runtime_dependency 'redis-namespace', '~> 1.10'
   spec.add_dependency 'httparty', '~> 0.24.0'
-  spec.add_runtime_dependency 'jwt', '~> 2.7'
+  spec.add_runtime_dependency 'jwt', '~> 3.2'
   spec.add_runtime_dependency 'activesupport', '~> 8.0'
   spec.add_runtime_dependency 'json', '~> 2.6', '>= 2.6.3'
 end
